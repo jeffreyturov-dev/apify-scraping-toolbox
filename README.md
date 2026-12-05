@@ -1,14 +1,14 @@
 # Apify Scraping Toolbox — AI-Agent-Ready Data APIs
 
-15 production data, monitoring and audit APIs — **Google Maps leads, social profiles, web RAG, API change monitoring, Google reviews, local AI presence, brand mentions and citations, French fuel prices, hotel rates and AEO checks** — callable by AI agents through the [Apify MCP server](https://mcp.apify.com), or directly via one HTTP call.
+16 production data, monitoring and audit APIs — **Google Maps leads, social profiles, web RAG, API change monitoring, Google reviews, local AI presence, brand mentions and citations, French fuel prices, hotel rates, agent failure recovery and AEO checks** — callable by AI agents through the [Apify MCP server](https://mcp.apify.com), or directly via one HTTP call.
 
-> All 15 Actors use pay-per-event pricing; none is currently marketed as free. Where `dryRun` is supported, it skips Actor event charges but not necessarily compute, browser, proxy or external-provider usage. All paid Actors are x402-ready for eligible agentic payments in USDC on Base.
+> All 16 Actors use pay-per-event pricing; none is currently marketed as free. Where `dryRun` is supported, it skips Actor event charges but not necessarily compute, browser, proxy or external-provider usage. All paid Actors are x402-ready for eligible agentic payments in USDC on Base.
 
-Browse the [public example toolbox](https://adagasolutions.lu/toolbox/) or the [15 detailed API pages](https://adagasolutions.lu/apis/) with real inputs, output excerpts, run IDs, durations and measured platform usage.
+Browse the [public example toolbox](https://adagasolutions.lu/toolbox/) or the [16 detailed API pages](https://adagasolutions.lu/apis/) with real inputs, output excerpts, run IDs, durations and measured platform usage.
 
 ## The tools
 
-Prices below are the current FREE-tier event prices verified through the Apify API on 8 November 2026. Subscription-tier discounts may apply on Apify.
+Prices below are the current FREE-tier event prices verified through the Apify API on 5 December 2026. Subscription-tier discounts may apply on Apify.
 
 | Tool | Use this tool when… | Current price | Proof and links |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Prices below are the current FREE-tier event prices verified through the Apify A
 | **Local AI Presence Monitor** | You need a persistent baseline and alerts for new reviews, rating changes or website AI-readiness regressions | $0.25/run + $0.25/business + $0.10/competitor + $0.10/alert | [Proof](https://adagasolutions.lu/apis/local-ai-presence-monitor.html) · [Store](https://apify.com/travelmonitorlab/local-ai-presence-monitor) |
 | **AI Brand Visibility Tracker** | You need to measure exact brand mentions and official-domain citations in real answers from a selected AI model | $0.05/run + $0.05/answer + $0.10/official citation | [Proof](https://adagasolutions.lu/apis/ai-brand-visibility-tracker.html) · [Store](https://apify.com/travelmonitorlab/ai-brand-visibility-tracker) |
 | **AEO & AI Visibility Checker** | You need seven technical website AI-readiness checks and a starter `llms.txt`; this does not prove AI citations | $0.01/run + $0.05/audit | [Proof](https://adagasolutions.lu/apis/aeo-ai-visibility-checker.html) · [Store](https://apify.com/travelmonitorlab/aeo-ai-visibility-checker) |
+| **EffectProof Guard** | You need an evidence-bound `RETRY`, `CHECK` or `STOP` decision after an ambiguous payment, booking, email or tool timeout | $0.01/valid non-dry-run recovery decision | [Proof](https://adagasolutions.lu/apis/effectproof-guard.html) · [Store](https://apify.com/travelmonitorlab/effectproof-guard) |
 | **Google Maps Business Scraper** | You need names, phones, websites, addresses, categories, ratings, reviews or GPS coordinates for a niche and city | $1/run + $0.03/business | [Proof](https://adagasolutions.lu/apis/google-maps-scraper.html) · [Store](https://apify.com/travelmonitorlab/google-maps-scraper) |
 | **Review Radar** | You need Google review monitoring, urgency classification and optional Slack alerts | $0.25/run + $0.01/new review + $0.05/Slack alert | [Proof](https://adagasolutions.lu/apis/review-radar.html) · [Store](https://apify.com/travelmonitorlab/review-radar) |
 | **Review Pitch Generator** | You need a review-based audit and personalized outreach draft for a prospect | $0.25/run + $0.10/pitch + $0.05/payload sent | [Proof](https://adagasolutions.lu/apis/review-pitch-generator.html) · [Store](https://apify.com/travelmonitorlab/review-pitch-generator) |
@@ -30,7 +31,7 @@ Prices below are the current FREE-tier event prices verified through the Apify A
 
 Google Maps uses a datacenter proxy by default to control cost; residential proxy is opt-in when needed. Proxy and platform usage are separate from Actor events.
 
-## 30 ready-to-run public tasks
+## 33 ready-to-run public tasks
 
 Each link opens a published Apify task with prefilled input. Technical dry-runs are identified as such; they must not be confused with a real commercial or AI-visibility result.
 
@@ -66,12 +67,17 @@ Each link opens a published Apify task with prefilled input. Technical dry-runs 
 | Measure three fixed-model AI queries | [Yasha fixed-model Brand Tracker](https://apify.com/travelmonitorlab/ai-brand-visibility-tracker/examples/yasha-fixed-model-multi-query-brand-tracker) |
 | Compare two brands across models and prompts | [Adaga solutions vs Manus Brand Tracker](https://apify.com/travelmonitorlab/ai-brand-visibility-tracker/examples/brand-p2-multi-model-competitors) |
 | Fetch two real Mersch hotel rate cards | [Mersch published hotel rates](https://apify.com/travelmonitorlab/travel-monitor-launch/examples/mersch-luxembourg-published-hotel-rates) |
+| Check a payment timeout before retrying | [EffectProof payment check](https://apify.com/travelmonitorlab/effectproof-guard/examples/payment-timeout-check) |
+| Retry an invoice with verified deduplication | [EffectProof verified retry](https://apify.com/travelmonitorlab/effectproof-guard/examples/invoice-dedup-retry) |
+| Stop an ambiguous email retry without proof | [EffectProof safe stop](https://apify.com/travelmonitorlab/effectproof-guard/examples/email-unknown-stop) |
 
 For a real Brand Tracker result, see run `FC19rOVtCldS03ASm`: one selected OpenRouter model answered a query about Adaga solutions in 4.48 seconds. The output recorded `mentioned: true`, `cited: false`, and one model-provided citation. This is evidence for one model, prompt and date—not universal AI visibility. The public task above remains a technical dry-run and makes no visibility claim.
 
-New acceptance proofs include run `ewhxiMDy3NcDAX2Y7` for three real Lyon businesses, run `63iU7PabbEbQLw0vD` for 226 official fuel-station records limited to departments 69 and 75, and run `rTzuzBVg0h45cFz3L` for three out of three Yasha Hotel answers measured with the fixed model `recursive/flint-v1.0:free`. Public Brand tasks use technical dry-run without a provider key; their linked real runs preserve the AI-answer evidence.
+New acceptance proofs include run `7h7yyuAgqYzdGQiBU` for three real Lyon businesses, run `63iU7PabbEbQLw0vD` for 226 official fuel-station records limited to departments 69 and 75, and run `rTzuzBVg0h45cFz3L` for three out of three Yasha Hotel answers measured with the fixed model `recursive/flint-v1.0:free`. Public Brand tasks use technical dry-run without a provider key; their linked real runs preserve the AI-answer evidence.
 
 Run `dk1Hi70ELwgSUp01I` adds the multi-model competitor proof: three real answers across two models, with one provider error preserved in the dataset rather than counted as a successful measurement. Run `7ObEuoyCma8msaGhq` fetched Hotel Martha and Hostellerie Val Fleuri from Visit Luxembourg in 3.686 seconds: two hotel cards, zero source errors, source URLs and HTML SHA-256 hashes. These are published min/max ranges, not live availability, date-specific quotes or pricing-parity scores.
+
+EffectProof payment-timeout run `urGzaVnA07kmKvNj0` returned `CHECK / CHECK_OUTCOME_FIRST`, retained the evidence hash and invoked no target payment tool. It does not claim a global exactly-once guarantee; its dry-run skipped the Actor event charge while platform usage remained separate.
 
 ## Use with AI agents (MCP)
 

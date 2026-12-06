@@ -14,47 +14,43 @@ Here are six lessons from the recorded runs.
 
 ### 1. A baseline is not a change-detection result
 
-The Stripe OpenAPI example (`jW0uxs1wQyafDZjEX`) fetched the public Stripe specification and stored a baseline. Its output says exactly that future runs will diff against this version.
+The Stripe OpenAPI example (`kbzYXY2gyBmogfDbB`) fetched the public Stripe specification in 3.188 seconds and stored a baseline. Its output says exactly that future runs will diff against this version.
 
 It does not prove that Stripe has no breaking changes. That requires a later comparison against a changed specification.
 
 Try the bounded task:
 https://apify.com/travelmonitorlab/api-breaking-change-radar/examples/stripe-openapi-breaking-change-watch
 
-### 2. AI answers need model, prompt and error provenance
+### 2. AI answers need model, prompt and citation provenance
 
-A fixed-model Yasha Hotel run (`rTzuzBVg0h45cFz3L`) measured three answers from `recursive/flint-v1.0:free`. All three mentioned the hotel. None was marked as citing the official `yashahotel.com` domain.
+A fixed-model Yasha Hotel run (`yamxYVE67VNMSUEAM`) measured three answers from `baidu/ernie-5.5-flash-preview:free` in 9.853 seconds. All three mentioned the hotel. None was marked as citing the official `yashahotel.com` domain, and each recorded zero citation URLs.
 
-Two answers contained one model-provided citation each. That is why total citation URLs and official-domain citations are separate fields.
+The three prompts, selected model, timestamp and per-answer results remain attached to the proof. Public dry-run configuration:
+https://apify.com/travelmonitorlab/ai-brand-visibility-tracker/examples/yasha-fixed-model-multi-query-brand-tracker
 
-A second proof (`dk1Hi70ELwgSUp01I`) compared Adaga solutions and Manus across prompts and models. It preserved three real answers across two models and one provider error. The failed provider call was not counted as a successful answer.
-
-Public dry-run configuration:
-https://apify.com/travelmonitorlab/ai-brand-visibility-tracker/examples/brand-p2-multi-model-competitors
-
-These are observations for named models, prompts and timestamps — not universal AI-visibility scores.
+These are observations for one named model, three prompts and one timestamp — not universal AI-visibility scores or verified hotel facts.
 
 ### 3. Preserve source anomalies instead of making the data look tidy
 
-Hotel Rate Monitoring run `7ObEuoyCma8msaGhq` fetched Hotel Martha and Hostellerie Val Fleuri from Visit Luxembourg in 3.686 seconds. It returned two cards with zero source errors.
+Hotel Rate Monitoring run `JyWvoctrdwvfvyhTD` fetched Hotel Martha and Hostellerie Val Fleuri from Visit Luxembourg in 3.972 seconds. It returned two cards with zero source errors.
 
 One source labels a suite with minimum 201 and maximum 195. The Actor keeps those values and flags the anomaly rather than swapping them into a plausible-looking range.
 
 Every card includes the source URL, fetch timestamp, HTTP status and HTML SHA-256 hash. The values are published min/max rates, not live availability, date-specific quotes or OTA parity scores.
 
 Real dataset:
-https://api.apify.com/v2/datasets/HzYByHb18ia1v9p0T/items
+https://api.apify.com/v2/datasets/o5dgJL4abNp8UEycZ/items
 
 Public task:
 https://apify.com/travelmonitorlab/travel-monitor-launch/examples/mersch-luxembourg-published-hotel-rates
 
 ### 4. Validate the resolved business before using review data
 
-A Luxembourg Review Radar run requested `Le Bouquet Garni Luxembourg` and returned five real review records. The output's resolved place was `Restaurant Auberge Gourmande`.
+Review Radar run `g2ZC4zZl2MqCFalxP` requested `Le Bouquet Garni Luxembourg`, resolved the place as `Restaurant Postkutsch` and returned zero review records.
 
-That mismatch is useful evidence: a workflow must preserve both query and resolved place, and a human should validate the mapping before assigning reviews to a prospect or sending an alert.
+That mismatch and empty result are useful evidence: a workflow must preserve both query and resolved place, and a human should validate the mapping before assigning reviews to a prospect or sending an alert. This run is not presented as a successful review extraction.
 
-A related five-review report for Esch-sur-Alzette returned `clean` because none of those five recent reviews was at three stars or below. That says nothing about reviews outside the bounded sample.
+A related five-review report for Esch-sur-Alzette (`8Zig9hhLTNqW3Ncs2`) returned `clean` for Restaurant Auberge Gourmande because none of those five recent reviews was at three stars or below. That says nothing about reviews outside the bounded sample.
 
 Public task:
 https://apify.com/travelmonitorlab/review-radar/examples/luxembourg-city-restaurant-review-triage
@@ -65,15 +61,15 @@ Updated Lyon Maps run `7h7yyuAgqYzdGQiBU` returned three restaurants in 81.643 s
 
 The dentist example previously combined two generic queries with `maxResults: 30`, producing 30 detail-page timeouts. I replaced that task input with one localized query and `maxResults: 3`; the public task now points to the successful three-record run.
 
-The French fuel example returned 226 station records after filtering Gazole data to departments 69 and 75. The sample station and price are a timestamped snapshot, not a claim about today's cheapest fuel.
+Fuel run `mvrBSJoFUQjnu83kC` returned 235 station records in 4.059 seconds after filtering Gazole data to departments 69 and 75. The sample station and price are a timestamped snapshot, not a claim about today's cheapest fuel.
 
-The Bubbles Coiffure audit analyzed three reviews and recorded a presence score of 70 in dry-run billing. It is a bounded audit result, not a scientific ranking.
+The Bubbles Coiffure audit (`4QdbVBXjAAxdDJDFz`) analyzed three reviews and recorded a presence score of 70 in dry-run billing. It is a bounded audit result, not a scientific ranking.
 
 ### 6. A timeout is not proof that a retry is safe
 
 EffectProof Guard run `urGzaVnA07kmKvNj0` received a dispatched payment request with a `timeout` outcome and an `unknown` observed status. Its evidence described a verified outcome-query capability and only declared same-key deduplication.
 
-The decision was `CHECK / CHECK_OUTCOME_FIRST`: query the original operation before deciding whether a retry is allowed. The Actor invoked no target payment tool and claimed no global exactly-once guarantee. The dry-run charged zero Actor events; measured platform usage was $0.00129101.
+The decision was `CHECK / CHECK_OUTCOME_FIRST`: query the original operation before deciding whether a retry is allowed. The Actor invoked no target payment tool and claimed no global exactly-once guarantee. The dry-run charged zero Actor events; measured platform usage was $0.000185767308.
 
 Try the bounded payment-timeout task:
 https://apify.com/travelmonitorlab/effectproof-guard/examples/payment-timeout-check

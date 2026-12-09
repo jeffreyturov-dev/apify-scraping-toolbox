@@ -77,7 +77,7 @@ Set `dryRun: false` and provide `apiKey` as a secret. Keep the model fixed. Exam
 
 Use an actual available OpenRouter model identifier; do not copy the placeholder model above into a real run. Check provider availability and price before running.
 
-Current published FREE-tier Actor pricing is $0.05 per non-dry run, $0.05 per successfully measured answer and $0.10 per answer citing the official domain. Failed provider calls are not charged as measured answers. Confirm current pricing and provider cost before a cost-sensitive run.
+Current published FREE-tier Actor pricing is $0.05005 per successfully measured answer. There is no separate custom run-started or official-citation event. Failed provider calls are not charged as measured answers. Confirm current pricing and provider cost before a cost-sensitive run.
 
 ### HTTP
 

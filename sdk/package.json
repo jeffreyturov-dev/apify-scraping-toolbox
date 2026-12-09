@@ -42,7 +42,7 @@
     "type": "git",
     "url": "git+https://github.com/jeffreyturov-dev/apify-scraping-toolbox.git"
   },
-  "homepage": "https://adagasolutions.lu/developers/?utm_source=npm&utm_medium=package&utm_campaign=adaga_toolbox",
+  "homepage": "https://adagasolutions.lu/toolbox/?utm_source=npm&utm_medium=package&utm_campaign=adaga_toolbox",
   "bugs": {
     "url": "https://github.com/jeffreyturov-dev/apify-scraping-toolbox/issues"
   },

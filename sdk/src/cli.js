@@ -76,7 +76,7 @@ Prefer APIFY_TOKEN. The token is sent only to api.apify.com. No usage telemetry 
 Actor runs consume Apify usage and Actor event charges. Set --max-charge for budget control.
 Use resume/status/items with an existing run ID to avoid starting a duplicate run.
 
-Documentation: https://adagasolutions.lu/developers/?utm_source=cli&utm_medium=help&utm_campaign=adaga_toolbox
+Documentation: https://adagasolutions.lu/toolbox/?utm_source=cli&utm_medium=help&utm_campaign=adaga_toolbox
 Support: https://adagasolutions.lu/support/?utm_source=cli&utm_medium=help&utm_campaign=adaga_toolbox`;
 }
 
@@ -99,7 +99,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   if (command === '--version' || command === '-v' || command === 'version') { output({ verdict: 'ok', version: VERSION }); return; }
   if (command === 'init') { await init(env); return; }
   if (command === 'docs') {
-    output({ verdict: 'ok', documentation: 'https://adagasolutions.lu/developers/?utm_source=cli&utm_medium=docs&utm_campaign=adaga_toolbox', skills: 'https://adagasolutions.lu/developers/skills/?utm_source=cli&utm_medium=docs&utm_campaign=adaga_toolbox', support: 'https://adagasolutions.lu/support/?utm_source=cli&utm_medium=docs&utm_campaign=adaga_toolbox' });
+    output({ verdict: 'ok', documentation: 'https://adagasolutions.lu/toolbox/?utm_source=cli&utm_medium=docs&utm_campaign=adaga_toolbox', skills: 'https://skills.sh/jeffreyturov-dev/apify-scraping-toolbox', support: 'https://adagasolutions.lu/support/?utm_source=cli&utm_medium=docs&utm_campaign=adaga_toolbox' });
     return;
   }
 

@@ -31,7 +31,7 @@ The Actor returns public listing data. It does not provide private emails, guara
 5. Obtain the user's Apify token through the client's secret flow. Never print it, commit it, or put it in a public task.
 6. Explain that a real run can incur Actor event charges plus separate Apify platform/proxy usage. Do not launch a large paid run without scope and budget approval.
 
-Current published FREE-tier Actor pricing is $1 per non-dry run plus $0.03 per valid business. Confirm the listing before a cost-sensitive run.
+Current published FREE-tier Actor pricing is $0.50 per non-dry run plus $0.005 per valid business. Confirm the listing before a cost-sensitive run.
 
 ## Recommended first run
 

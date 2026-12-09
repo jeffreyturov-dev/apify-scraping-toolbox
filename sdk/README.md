@@ -84,8 +84,8 @@ The public MCP endpoint exposes the same Actors to compatible agents:
 
 - Endpoint: `https://adagasolutions.lu/mcp` (JSON-RPC POST)
 - Discovery: `npx adaga-apify-toolbox mcp-tools`
-- Developer documentation: https://adagasolutions.lu/developers/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
-- Agent skills: https://adagasolutions.lu/developers/skills/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
+- Developer documentation: https://adagasolutions.lu/toolbox/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
+- Agent skills: https://skills.sh/jeffreyturov-dev/apify-scraping-toolbox
 
 The MCP endpoint passes the caller's Apify token directly to Apify. It does not provide free upstream data or bypass provider restrictions.
 
@@ -99,7 +99,7 @@ Errors include `code`, HTTP `status` when available, `runId` when relevant, and 
 
 - Documentation and real runnable examples: https://adagasolutions.lu/toolbox/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
 - Support policy and measured response times: https://adagasolutions.lu/support/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
-- Authentic review links: https://adagasolutions.lu/reviews/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
+- Authentic review links: https://adagasolutions.lu/avis/?utm_source=npm&utm_medium=readme&utm_campaign=adaga_toolbox
 - SDK bugs: https://github.com/jeffreyturov-dev/apify-scraping-toolbox/issues
 - Actor-specific bugs: the Issues tab on the corresponding Apify Store listing
 

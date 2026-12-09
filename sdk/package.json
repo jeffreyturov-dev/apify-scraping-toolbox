@@ -1,0 +1,53 @@
+{
+  "name": "adaga-apify-toolbox",
+  "version": "1.0.0",
+  "description": "JavaScript SDK and CLI for Adaga solutions public-data Actors: Google Maps, AI visibility, social data, reviews and developer tools on Apify.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "adaga-toolbox": "./src/cli.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:integration": "node --test test/integration.test.js",
+    "check": "node --check src/cli.js && node --check src/client.js && npm test",
+    "prepack": "npm run check"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "apify",
+    "google-maps-scraper",
+    "lead-generation",
+    "ai-visibility",
+    "brand-monitoring",
+    "mcp",
+    "scraper",
+    "cli",
+    "adaga"
+  ],
+  "author": "Adaga solutions <jeffreyturov@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffreyturov-dev/apify-scraping-toolbox.git"
+  },
+  "homepage": "https://adagasolutions.lu/developers/?utm_source=npm&utm_medium=package&utm_campaign=adaga_toolbox",
+  "bugs": {
+    "url": "https://github.com/jeffreyturov-dev/apify-scraping-toolbox/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

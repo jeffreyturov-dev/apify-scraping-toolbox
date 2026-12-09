@@ -1,0 +1,18 @@
+{
+  "configVersion": 1,
+  "project": "Adaga solutions developer toolbox",
+  "publisher": "Adaga solutions",
+  "apifyProfileName": "Adaga Automation Lab",
+  "legacyProjectName": "Travel Monitor Lab",
+  "store": "https://apify.com/travelmonitorlab",
+  "documentation": "https://adagasolutions.lu/developers/",
+  "mcp": "https://adagasolutions.lu/mcp",
+  "support": "https://adagasolutions.lu/support/",
+  "reviews": "https://adagasolutions.lu/reviews/",
+  "campaign": {
+    "name": "developer_intent_test_2026_12",
+    "startedAt": "2026-12-09",
+    "reviewAfter": "2026-12-23",
+    "candidates": ["google-maps-scraper", "ai-brand-visibility-tracker"]
+  }
+}

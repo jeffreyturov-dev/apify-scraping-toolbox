@@ -1,0 +1,31 @@
+name: SDK CI
+
+on:
+  push:
+    paths: ['sdk/**', '.github/workflows/sdk-ci.yml']
+  pull_request:
+    paths: ['sdk/**', '.github/workflows/sdk-ci.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+        working-directory: sdk
+      - run: ADAGA_INTEGRATION=1 node --test test/integration.test.js
+        working-directory: sdk
+        env:
+          APIFY_TOKEN: ''
+      - run: npm pack --dry-run
+        working-directory: sdk

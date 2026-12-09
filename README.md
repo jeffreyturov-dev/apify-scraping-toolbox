@@ -79,6 +79,29 @@ Hotel run `JyWvoctrdwvfvyhTD` fetched Hotel Martha and Hostellerie Val Fleuri fr
 
 EffectProof payment-timeout run `urGzaVnA07kmKvNj0` returned `CHECK / CHECK_OUTCOME_FIRST`, retained the evidence hash and invoked no target payment tool. It does not claim a global exactly-once guarantee; its dry-run skipped the Actor event charge while platform usage remained separate.
 
+## JavaScript SDK and CLI
+
+Node.js 20+ users can call every public Actor and the two flagship workflows through one package:
+
+```bash
+npm install adaga-apify-toolbox
+npx adaga-apify-toolbox actors
+npx adaga-apify-toolbox maps "restaurants in Lyon" --max-results 10 --max-charge 2
+```
+
+The SDK supports bounded charges, asynchronous start/status/resume, dataset pagination, JSON/JSONL output and actionable errors. See [`sdk/README.md`](sdk/README.md).
+
+## Installable agent skills
+
+- [Google Maps lead generation](https://skills.sh/jeffreyturov-dev/apify-scraping-toolbox/scraping-google-maps-lead-generation)
+- [Measuring AI brand visibility](https://skills.sh/jeffreyturov-dev/apify-scraping-toolbox/measuring-ai-brand-visibility)
+
+```bash
+npx skills add jeffreyturov-dev/apify-scraping-toolbox
+```
+
+The skills include cost-safe first runs, real-versus-dry-run boundaries, output interpretation and tracked links to the corresponding Actors and recorded proofs.
+
 ## Use with AI agents (MCP)
 
 Add the Apify MCP server to your client:

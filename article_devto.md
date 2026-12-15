@@ -2,7 +2,7 @@
 
 **Tags:** apify, webscraping, mcp, ai, leadgeneration
 
-> Historical launch article. The catalog has since grown to 16 Actors and launch prices have changed. For current prices, 33 public tasks and verified run proofs, use [README.md](README.md) and the [live API catalog](https://adagasolutions.lu/apis/).
+> Historical launch article. The Store now lists 20 public Actors, including 16 flagship APIs, and launch prices have changed. For current prices, 47 public tasks and verified run proofs, use [README.md](README.md) and the [live API catalog](https://adagasolutions.lu/apis/).
 
 ---
 

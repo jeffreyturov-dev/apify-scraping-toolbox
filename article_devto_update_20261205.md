@@ -1,14 +1,14 @@
 ---
-title: I published 33 runnable API examples — here is what the real outputs taught me
+title: I published 47 runnable API examples — here is what the real outputs taught me
 published: true
 tags: apify, webscraping, mcp, ai
 ---
 
 A green run status is not enough to trust an API. I want to inspect the dataset, understand the billing mode and see what happened when a provider or a source misbehaved.
 
-I maintain 16 public Apify Actors at Adaga solutions. The toolbox now links 33 prefilled public tasks covering local-business data, reviews, social profiles, RAG, AI-brand evidence, hotel rate cards, French fuel prices, OpenAPI monitoring and evidence-bound timeout recovery.
+I maintain 20 public Apify Actors at Adaga solutions, including 16 flagship APIs with detailed integration guides. The toolbox now links 47 prefilled public tasks covering local-business data, reviews, social profiles, RAG, AI-brand evidence, hotel rate cards, French fuel prices, OpenAPI monitoring and evidence-bound timeout recovery.
 
-This is not a claim of 33 customers or 33 universally comparable benchmarks. It is a set of small, reproducible inputs with their outputs and limitations.
+These examples are not customer counts or universally comparable benchmarks. It is a set of small, reproducible inputs with their outputs and limitations.
 
 Here are six lessons from the recorded runs.
 
@@ -77,7 +77,7 @@ https://apify.com/travelmonitorlab/effectproof-guard/examples/payment-timeout-ch
 Input, output and limitations:
 https://adagasolutions.lu/apis/effectproof-guard.html
 
-### What the 33 public tasks are for
+### What the 47 public tasks are for
 
 Start with the smallest input, inspect the actual dataset, then decide whether the tool fits your workflow. Technical dry-runs are labelled as such; they skip Actor event charges but not necessarily compute, browser, proxy or external-provider usage.
 

@@ -4,9 +4,9 @@ Guidance for AI coding agents working in this repository.
 
 ## What this repo is
 
-Documentation + examples for 15 production data APIs published on the Apify Store
+Documentation + examples for 20 public Actors on the Apify Store, including 16 flagship production data APIs
 (https://apify.com/travelmonitorlab). The actor source code is NOT in this repo —
-this is the discovery/integration surface. All actors are pay-per-event and x402-ready.
+this is the discovery/integration surface. The 16 flagship actors are pay-per-event and x402-ready.
 
 ## Conventions
 

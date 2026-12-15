@@ -6,6 +6,8 @@
 
 Browse the [public example toolbox](https://adagasolutions.lu/toolbox/) or the [16 detailed API pages](https://adagasolutions.lu/apis/) with real inputs, output excerpts, run IDs, durations and measured platform usage.
 
+The Store currently lists **20 public Actors**: the 16 flagship APIs below plus [Giva Sverige](https://apify.com/travelmonitorlab/giva-sverige-scraper), [Outskill curriculum](https://apify.com/travelmonitorlab/outskill-scraper), [Campo de Ourique property monitoring](https://apify.com/travelmonitorlab/remax-campo-de-ourique-scraper) and [Sun Position](https://apify.com/travelmonitorlab/sun-position-api). The specialized Actors have verified public examples; the 16 flagship APIs also have detailed integration guides.
+
 ## The tools
 
 Prices below are FREE-tier event prices verified through the Apify API on 5 December 2026, except Google Maps and AI Brand Visibility Tracker which were rechecked on 9 December 2026. Subscription-tier discounts may apply on Apify.
@@ -31,7 +33,7 @@ Prices below are FREE-tier event prices verified through the Apify API on 5 Dece
 
 Google Maps uses a datacenter proxy by default to control cost; residential proxy is opt-in when needed. Proxy and platform usage are separate from Actor events.
 
-## 33 ready-to-run public tasks
+## 47 ready-to-run public tasks
 
 Each link opens a published Apify task with prefilled input. Technical dry-runs are identified as such; they must not be confused with a real commercial or AI-visibility result.
 
@@ -69,7 +71,21 @@ Each link opens a published Apify task with prefilled input. Technical dry-runs 
 | Fetch two real Mersch hotel rate cards | [Mersch published hotel rates](https://apify.com/travelmonitorlab/travel-monitor-launch/examples/mersch-luxembourg-published-hotel-rates) |
 | Check a payment timeout before retrying | [EffectProof payment check](https://apify.com/travelmonitorlab/effectproof-guard/examples/payment-timeout-check) |
 | Retry an invoice with verified deduplication | [EffectProof verified retry](https://apify.com/travelmonitorlab/effectproof-guard/examples/invoice-dedup-retry) |
-| Stop an ambiguous email retry without proof | [EffectProof safe stop](https://apify.com/travelmonitorlab/effectproof-guard/examples/email-unknown-stop) |
+| Stop an ambiguous email retry without proof | [EffectProof safe stop](https://apify.com/travelmonitorlab/effectproof-guard/examples/email-unknown-stop) || Swedish nonprofit research | [Giva Sverige member organization directory](https://apify.com/travelmonitorlab/giva-sverige-scraper/examples/list-giva-sverige-member-organizations) |
+| Swedish nonprofit research | [Swedish charity campaign research scraper](https://apify.com/travelmonitorlab/giva-sverige-scraper/examples/research-swedish-charity-campaign-pages) |
+| Google Maps leads | [Dentist leads from Google Maps - ready list](https://apify.com/travelmonitorlab/google-maps-scraper/examples/google-maps-dentists-leads) |
+| Google Maps leads | [Scrape Paris restaurants from Google Maps](https://apify.com/travelmonitorlab/google-maps-scraper/examples/google-maps-restaurants-paris) |
+| French fuel prices | [France diesel prices - all stations tracker](https://apify.com/travelmonitorlab/hermes-revenu-api/examples/prix-carburant-france-complete) |
+| LinkedIn public data | [LinkedIn CEO profiles extractor](https://apify.com/travelmonitorlab/linkedin-profile-scraper/examples/linkedin-ceo-profiles) |
+| Course curriculum research | [AI Generalist Bootcamp curriculum scraper](https://apify.com/travelmonitorlab/outskill-scraper/examples/extract-ai-generalist-bootcamp-curriculum) |
+| Campo de Ourique property monitoring | [Monitor Campo de Ourique apartment prices](https://apify.com/travelmonitorlab/remax-campo-de-ourique-scraper/examples/monitor-campo-de-ourique-apartment-prices) |
+| Campo de Ourique property monitoring | [3-bedroom apartments in Campo de Ourique](https://apify.com/travelmonitorlab/remax-campo-de-ourique-scraper/examples/three-bedroom-apartments-campo-de-ourique) |
+| Campo de Ourique property monitoring | [2-bedroom apartments in Campo de Ourique](https://apify.com/travelmonitorlab/remax-campo-de-ourique-scraper/examples/two-bedroom-apartments-campo-de-ourique) |
+| Sun position and solar planning | [Compare sun position across European cities](https://apify.com/travelmonitorlab/sun-position-api/examples/compare-sun-position-three-european-cities) |
+| Sun position and solar planning | [Lisbon solar angles and sunrise calculator](https://apify.com/travelmonitorlab/sun-position-api/examples/sun-position-lisbon-solar-planning) |
+| Sun position and solar planning | [Luxembourg summer solstice sun position](https://apify.com/travelmonitorlab/sun-position-api/examples/sun-position-luxembourg-summer-solstice) |
+| TikTok public data | [TikTok competitor monitoring made easy](https://apify.com/travelmonitorlab/tiktok-scraper/examples/tiktok-brand-monitoring) |
+
 
 Real Brand Tracker run `yamxYVE67VNMSUEAM` measured three answers from `baidu/ernie-5.5-flash-preview:free` in 9.853 seconds. All three mentioned Yasha Hotel; none cited the official `yashahotel.com` domain and each recorded zero citation URLs. This is evidence for one model, three prompts and one date—not universal AI visibility. Public Brand tasks use technical dry-run without a provider key; the linked real run preserves the AI-answer evidence.
 
